@@ -1,0 +1,49 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="beIN SPORTS 1" tvg-logo="https://icon2.cleanpng.com/20180806/lue/4cee9ec04cf9b646d60901e068ff288e.webp" group-title="All Channels",beIN SPORTS 1
+http://tv.neon-iq.com/Sport1/index.fmp4.m3u8
+#EXTINF:-1 tvg-name="beIN SPORTS 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_bein_sports_2.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20170228135704" group-title="All Channels",beIN SPORTS 2
+http://tv.neon-iq.com/Sport2/index.fmp4.m3u8
+#EXTINF:-1 tvg-name="beIN SPORTS 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Logo_bein_sports_3.png/1920px-Logo_bein_sports_3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="All Channels",beIN SPORTS 3
+http://tv.neon-iq.com/Sport3/index.fmp4.m3u8
+#EXTINF:-1 tvg-name="beIN SPORTS 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/96/Logo_bein_sports_4.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20170228140245" group-title="All Channels",beIN SPORTS 4
+http://tv.neon-iq.com/Sport4/index.fmp4.m3u8
+#EXTINF:-1 tvg-name="beIN SPORTS 5" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/14/BeIN%2Bsports%2B5.png/revision/latest?cb=20251214104942" group-title="All Channels",beIN SPORTS 5
+http://tv.neon-iq.com/Sport5/index.fmp4.m3u8
+#EXTINF:-1 tvg-name="beIN SPORTS 6" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch646_425_305" group-title="All Channels",beIN SPORTS 6
+http://tv.neon-iq.com/Sport6/index.fmp4.m3u8
+#EXTINF:-1 tvg-name="beIN SPORTS 7" tvg-logo="https://satellitesolutions.com/wp-content/uploads/2023/09/BEIN7.png" group-title="All Channels",beIN SPORTS 7
+http://tv.neon-iq.com/Sport7/index.fmp4.m3u8
+#EXTINF:-1 tvg-name="beIN SPORTS 8" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEzPs4SrmBYw7J_VYlw26G0LAdBdSdUKXTdw&s" group-title="All Channels",beIN SPORTS 8
+http://tv.neon-iq.com/Sport8/index.fmp4.m3u8
+#EXTINF:-1 tvg-name="beIN SPORTS News" group-title="All Channels",beIN SPORTS News
+https://tv.vodu.me:1995/live/beinsport-news/playlist.m3u8
+#EXTINF:-1 tvg-name="MBC ACTION" group-title="All Channels",MBC ACTION
+https://tv.vodu.me:1995/nile2/MBCAction/playlist.m3u8
+#EXTINF:-1 tvg-name="STARZPLAY 1" group-title="All Channels",STARZPLAY 1
+https://tv.vodu.me:1995/live/ad-sport1/playlist.m3u8
+#EXTINF:-1 tvg-name="STARZPLAY 2" group-title="All Channels",STARZPLAY 2
+https://tv.vodu.me:1995/live/ad-sport2/playlist.m3u8
+#EXTINF:-1 tvg-name="ABC NEWS" group-title="All Channels",ABC NEWS
+https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master_4000.m3u8
+#EXTINF:-1 tvg-name="FOX NEWS" group-title="All Channels",FOX NEWS
+https://tv.vodu.me:1995/osn/osnfoxnews/playlist.m3u8
+#EXTINF:-1 tvg-name="BBC NEWS" group-title="All Channels",BBC NEWS
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
+#EXTINF:-1 tvg-name="CNN" group-title="All Channels",CNN
+https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
+#EXTINF:-1 tvg-name="CBS NEWS" group-title="All Channels",CBS NEWS
+https://cbsn-us.cbsnstream.cbsnews.com:443/out/v1/55a8648e8f134e82a470f83d562deeca/master_24.m3u8
+#EXTINF:-1 tvg-name="Alsharqia News" group-title="All Channels",Alsharqia News
+https://tv.vodu.me:1995/nile2/alsharqia_news/playlist.m3u8
+#EXTINF:-1 tvg-name="Alsharqia" group-title="All Channels",Alsharqia
+https://tv.vodu.me:1995/nile2/alsharqiya/playlist.m3u8
+#EXTINF:-1 tvg-name="Alarabiya" group-title="All Channels",Alarabiya
+https://live.alarabiya.net:443/alarabiapublish/alarabiya.smil/alarabiapublish/alarabiya_1080p/chunks.m3u8
+#EXTINF:-1 tvg-name="MBC IRAQ" group-title="All Channels",MBC IRAQ
+https://tv.vodu.me:1995/live/MBCIRAQHD/playlist.m3u8
+#EXTINF:-1 tvg-name="UTV" group-title="All Channels",UTV
+https://tv.vodu.me:1995/live/utv/playlist.m3u8
+#EXTINF:-1 tvg-name="RT" group-title="All Channels",RT
+https://tv.vodu.me:1995/live/RT-Arab/playlist.m3u8
+#EXTINF:-1 tvg-name="Spacetoon" group-title="All Channels",Spacetoon
+https://tv.vodu.me:1995/live/spacetoon/playlist.m3u8
